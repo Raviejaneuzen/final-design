@@ -1,0 +1,215 @@
+/* Mobile-Only Responsive Styles for Hero Sections */
+/* Goal: Mirror the side-by-side split layout on mobile devices (About Us style) */
+
+@media (max-width: 991px) {
+
+    /* --- Industries Page --- */
+    .industries-new-hero {
+        display: flex !important;
+        flex-direction: row !important;
+        height: 50vh !important;
+        min-height: 400px !important;
+        width: 100% !important;
+        overflow: hidden !important;
+        background: #ffffff !important;
+        margin-top: 0 !important;
+        padding-top: 40px !important;
+        /* Tighter gap to floating navbar */
+    }
+
+    .hero-left-panel {
+        flex: 0 0 40% !important;
+        max-width: 40% !important;
+        width: 40% !important;
+        padding: 20px 10px !important;
+        justify-content: center !important;
+        text-align: left !important;
+        display: flex !important;
+        align-items: center !important;
+        background: #ffffff !important;
+        z-index: 2 !important;
+    }
+
+    .industries-hero-right-panel {
+        flex: 0 0 60% !important;
+        max-width: 60% !important;
+        width: 60% !important;
+        padding: 20px 20px !important;
+        justify-content: center !important;
+        text-align: left !important;
+        display: flex !important;
+        flex-direction: column !important;
+        position: relative !important;
+        z-index: 1 !important;
+        overflow: hidden !important;
+    }
+
+    /* Ensure the tech pattern overlay is visible in side-by-side mobile */
+    .industries-tech-pattern-overlay {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        background-size: cover !important;
+        background-position: center !important;
+        z-index: 0 !important;
+    }
+
+    .industries-hero-right-content {
+        position: relative !important;
+        z-index: 2 !important;
+        width: 100% !important;
+    }
+
+    .hero-title-wrapper h1 {
+        font-size: clamp(1.4rem, 5vw, 2.2rem) !important;
+        line-height: 1.15 !important;
+        text-align: left !important;
+        color: #111 !important;
+    }
+
+    .hero-title-wrapper h1 span.serif-italic {
+        display: inline !important;
+        font-style: italic !important;
+    }
+
+    .industries-hero-right-content h2 {
+        font-size: clamp(2rem, 6vw, 2.8rem) !important;
+        margin-bottom: 15px !important;
+        color: #ff4500 !important;
+        text-shadow: 0 4px 10px rgba(0, 0, 0, 0.8) !important;
+    }
+
+    .industries-hero-right-content p {
+        font-size: clamp(0.9rem, 3vw, 1.1rem) !important;
+        line-height: 1.5 !important;
+        max-width: 100% !important;
+        color: #fff !important;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8) !important;
+    }
+
+    .orange-accent-line {
+        display: none !important;
+    }
+
+    /* --- Capabilities Page --- */
+    .capabilities-hero-split {
+        display: flex !important;
+        flex-direction: row !important;
+        height: 50vh !important;
+        min-height: 400px !important;
+        margin-top: -65px !important;
+        /* Aggressive pull up */
+        padding-top: 0 !important;
+        /* Gap eliminated */
+    }
+
+    .capabilities-hero-left {
+        flex: 0 0 40% !important;
+        max-width: 40% !important;
+        padding: 5px 10px !important;
+        /* Tighter padding */
+    }
+
+    .capabilities-hero-right {
+        flex: 0 0 60% !important;
+        max-width: 60% !important;
+        padding: 5px 20px !important;
+        /* Tighter padding */
+    }
+
+    .capabilities-hero-content-left h1 {
+        font-size: clamp(1.4rem, 5vw, 2.2rem) !important;
+    }
+
+    .capabilities-hero-title-right {
+        font-size: clamp(2rem, 6vw, 2.8rem) !important;
+    }
+
+    .capabilities-hero-subtitle-right {
+        font-size: clamp(0.9rem, 3vw, 1.1rem) !important;
+    }
+
+    .capabilities-hero-content-left {
+        margin-bottom: 20px !important;
+    }
+
+    /* --- Success Stories Page --- */
+    .stories-hero-split {
+        display: flex !important;
+        flex-direction: row !important;
+        height: 50vh !important;
+        min-height: 400px !important;
+        margin-top: -65px !important;
+        /* Aggressive pull up */
+        padding-top: 0 !important;
+        /* Gap eliminated */
+    }
+
+    .stories-hero-left {
+        flex: 0 0 40% !important;
+        max-width: 40% !important;
+        padding: 5px 10px !important;
+    }
+
+    .stories-hero-right {
+        flex: 0 0 60% !important;
+        max-width: 60% !important;
+        padding: 5px 20px !important;
+    }
+
+    .stories-hero-content-left h1 {
+        font-size: clamp(1.4rem, 5vw, 2.2rem) !important;
+    }
+
+    .stories-hero-title-right {
+        font-size: clamp(2rem, 6vw, 2.8rem) !important;
+    }
+
+    .stories-hero-subtitle-right {
+        font-size: clamp(0.9rem, 3vw, 1.1rem) !important;
+    }
+
+    .stories-hero-content-left {
+        margin-bottom: 20px !important;
+    }
+
+    /* --- Products Page --- */
+    .products-hero-split {
+        display: flex !important;
+        flex-direction: row !important;
+        height: 50vh !important;
+        min-height: 400px !important;
+        margin-top: 0 !important;
+        padding-top: 40px !important;
+    }
+
+    .products-hero-left {
+        flex: 0 0 40% !important;
+        max-width: 40% !important;
+        padding: 20px 10px !important;
+    }
+
+    .products-hero-right {
+        flex: 0 0 60% !important;
+        max-width: 60% !important;
+        padding: 20px 20px !important;
+    }
+
+    .products-hero-content-left h1 {
+        font-size: clamp(1.4rem, 5vw, 2.2rem) !important;
+    }
+
+    .products-hero-title-right {
+        font-size: clamp(2rem, 6vw, 2.8rem) !important;
+    }
+
+    .products-hero-subtitle-right {
+        font-size: clamp(0.9rem, 3vw, 1.1rem) !important;
+    }
+
+    .products-hero-content-left {
+        margin-bottom: 20px !important;
+    }
+}

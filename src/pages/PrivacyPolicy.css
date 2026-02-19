@@ -1,0 +1,44 @@
+/* Specific styles for Privacy Policy page to ensure content clears the fixed navbar */
+.privacy-policy-wrapper {
+    /* Ensure ample space at the top to clear the floating navbar */
+    padding-top: 160px !important;
+    padding-bottom: 5rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    max-width: 64rem;
+    /* Equivalent to max-w-5xl */
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ffffff;
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 991px) {
+    .privacy-policy-wrapper {
+        padding-top: 140px !important;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .privacy-policy-wrapper {
+        padding-top: 130px !important;
+        /* Slightly less on mobile, but enough for compact nav */
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Ensure headings have distinct styles if needed to override global H1s */
+.privacy-policy-wrapper h1 {
+    margin-bottom: 2rem;
+    color: #ff4500;
+}
+
+.privacy-section {
+    margin-bottom: 2.5rem;
+}
