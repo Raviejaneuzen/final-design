@@ -142,14 +142,14 @@ const Products = () => {
                                     <div className="bento-grid">
                                         {/* Left Column: Essential Info */}
                                         <div className="bento-main-info">
-                                            <div className="flex items-center gap-4">
-                                                <span className="bento-tagline">{product.tagline}</span>
-                                            </div>
-
                                             <h3 className="bento-title">
                                                 {product.name.replace('AI', '')}
                                                 <span style={{ color: '#ff4500' }}>AI</span>
                                             </h3>
+
+                                            <div className="flex items-center gap-4">
+                                                <span className="bento-tagline">{product.tagline}</span>
+                                            </div>
 
                                             <p className="bento-description">
                                                 {product.description}
